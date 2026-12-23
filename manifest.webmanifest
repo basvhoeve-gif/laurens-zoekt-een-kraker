@@ -1,0 +1,17 @@
+{
+"name":"Laurens zoekt een kraker",
+"short_name":"Krakers",
+"description":"Nieuwe carnavals- en après-skihits voor 2027. Swipe, luister en bewaar.",
+"lang":"nl",
+"id":"./",
+"start_url":"./",
+"scope":"./",
+"display":"standalone",
+"background_color":"#ffc917",
+"theme_color":"#0b4a9c",
+"icons":[
+{"src":"icoon-192.png","sizes":"192x192","type":"image/png"},
+{"src":"icoon-512.png","sizes":"512x512","type":"image/png"},
+{"src":"icoon-maskable-512.png","sizes":"512x512","type":"image/png","purpose":"maskable"}
+]
+}
