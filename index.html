@@ -1,9 +1,9 @@
 <!DOCTYPE html>
 <html lang="nl"><head><meta charset="utf-8">
 <title>Laurens zoekt een kraker</title>
-<meta name="claude:search" content="Nederlandse muziekpagina met nieuwe carnavalshits, vastelaovesmuziek uit Limburg en après-skihits. Je swipet door getekende platenhoezen zoals in Tinder: rechts bewaren, links overslaan, en luistert meteen op de hoes via de YouTube-speler. Met een bewaarde hitlijst, nieuws, agenda en het aantal dagen tot carnaval. Felgeel en rood, als een feestposter.">
+<meta name="claude:search" content="Nederlandse muziekpagina met nieuwe carnavalshits en après-skihits voor 2027. Je swipet door getekende platenhoezen zoals in Tinder: rechts bewaren, links overslaan, en luistert meteen op de hoes via de YouTube-speler. Met een bewaarde hitlijst, nieuws, agenda en het aantal dagen tot carnaval. Felgeel en rood, als een feestposter.">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Nieuwe carnavals-, vastelaoves- en après-skihits. Swipe, luister en bewaar.">
+<meta name="description" content="Nieuwe carnavals- en après-skihits voor 2027. Swipe, luister en bewaar.">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="theme-color" content="#c80f2c">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='15' fill='%23c80f2c'/%3E%3Ccircle cx='16' cy='16' r='6' fill='%23ffc917'/%3E%3C/svg%3E">
@@ -104,11 +104,11 @@ footer{font-size:14px;margin-top:36px;color:var(--zacht)}
 {
 const $=i=>document.getElementById(i),esc=s=>String(s??'').replace(/[&<>"']/g,c=>'&#'+c.charCodeAt(0)+';');
 const link=u=>/^https:\/\//.test(u)?esc(u):'#';
-const G={carnaval:'Carnaval',limburg:'Limburg','apres-ski':'Après-ski'};
+const G={carnaval:'Carnaval','apres-ski':'Après-ski'};
 const LIJST=[['Fijnfisjenie 2027','Carnaval, wekelijks bijgewerkt','1auVKcl09yyQuv60HrM32y'],['Carnaval 2027 HITS','Carnaval, van Moeilijk Straal','61nbJKn3LgQTGwp1CPQCam'],['Apres Ski Hüttenparty 2027','Après-ski, van HITMIX Music','0Hc8ygO6AOwv2xqeyDX9PO'],['Apres Ski Hits 2026/2027 NL','Après-ski, Nederlands','0ljZIW45aHf88HA3R3u2zp']];
 let D={nummers:[],nieuws:[],agenda:[]},st={ja:{},nee:{},bezoek:''},ber='',log=[],top1=null,bezig=false;
 try{const x=JSON.parse(localStorage.getItem('kraker'));if(x)st={...st,...x}}catch{}
-let ftr=st.ftr||'',sort=st.sort||'nieuw';
+let ftr=G[st.ftr]?st.ftr:'',sort=st.sort||'nieuw';
 const save=()=>{try{localStorage.setItem('kraker',JSON.stringify({...st,ftr,sort}))}catch{ber='Bewaren lukt niet in deze browser.'}};
 const nu=new Date(),pad=n=>String(n).padStart(2,'0'),iso=d=>d.getFullYear()+'-'+pad(d.getMonth()+1)+'-'+pad(d.getDate()),vandaag=iso(nu);
 const dag=s=>new Date(s+'T12:00'),diff=(a,b)=>Math.round((dag(a)-dag(b))/864e5);
@@ -119,7 +119,7 @@ const meta=s=>[G[s.genre],oud(s.datum),s.weergaven?s.weergaven.toLocaleString('n
 
 /* platenhoezen: licht van linksboven, elk genre eigen tekeningen */
 const h=s=>{let n=7;for(const c of s)n=(n*31+c.charCodeAt(0))>>>0;return n};
-const PAL={carnaval:[['#c80f2c','#ffc917','#fff'],['#0b6b3a','#ffc917','#ff5a3c'],['#1c4fb4','#ffc917','#ff4d4d'],['#e2551a','#fff','#ffd84a']],limburg:[['#0b6b3a','#ffc917','#e3203a'],['#b30f27','#ffc917','#23a35c'],['#7a1746','#ffc917','#35b56c']],'apres-ski':[['#0f6fa8','#8fd3ee','#ff5a3c'],['#cf3a4e','#ffb199','#ffd84a'],['#0d7f86','#a6e3dd','#ffc917'],['#3a4aa8','#a9bdf2','#ff6a4d']]};
+const PAL={carnaval:[['#c80f2c','#ffc917','#fff'],['#0b6b3a','#ffc917','#ff5a3c'],['#1c4fb4','#ffc917','#ff4d4d'],['#e2551a','#fff','#ffd84a']],'apres-ski':[['#0f6fa8','#8fd3ee','#ff5a3c'],['#cf3a4e','#ffb199','#ffd84a'],['#0d7f86','#a6e3dd','#ffc917'],['#3a4aa8','#a9bdf2','#ff6a4d']]};
 const conf=(n,p)=>{let o='';for(let i=0;i<34;i++){n=(n*1103515245+12345)>>>0;const x=(n>>>4)%400,y=130+(n>>>9)%290,r=(n>>>13)%180;o+=`<rect x="${x}" y="${y}" width="${7+i%6}" height="${5+i%4}" rx="${i%3}" fill="${p[1+i%2]}" opacity=".85" transform="rotate(${r} ${x} ${y})"/>`}return o};
 const mug=(x,k)=>`<g transform="translate(${x} 178) scale(${k})"><path d="M112 70h26q34 0 34 38v38q0 40-38 40h-22v-24h18q18 0 18-20v-28q0-20-18-20h-18z" fill="#f2e2bd"/><path d="M0 40h118l-6 200H6z" fill="#f6a91b"/><path d="M78 40h40l-6 200H70z" fill="#d9800c"/><path d="M20 80l4 130M50 80v130" stroke="#ffd777" stroke-width="9" stroke-linecap="round"/><path d="M-8 52q-10-34 24-36 14-28 44-12 34-18 46 12 30 2 22 34-6 22-24 12-6 34-22 10-20 14-34-2-18 12-30-2-20 8-26-16z" fill="#fff"/><path d="M84 6q34-2 24 12 30 2 22 34-6 22-24 12-6 34-22 10 14-30 0-68z" fill="#e9ddca"/></g>`;
 const steek=p=>`<g transform="translate(200 300)"><path d="M70-60q30-110 120-150-30 80-84 160z" fill="${p[2]}"/><path d="M52-66q0-120 62-172 4 90-28 178z" fill="${p[1]}"/><path d="M34-60q-24-100 14-180 30 80 20 180z" fill="#fff"/><path d="M-178 70Q-150-96 0-100 150-96 178 70 90 20 0 22-90 20-178 70z" fill="${p[1]}"/><path d="M0-100Q150-96 178 70 110 32 40 24q30-60-40-124z" fill="#0002"/><path d="M-178 70Q-90 20 0 22q90-2 178 48l-6 34Q90 58 0 58t-172 46z" fill="#fff"/><path d="M-160 78q160-70 320 0" fill="none" stroke="${p[2]}" stroke-width="9" stroke-dasharray="3 17" stroke-linecap="round"/><circle cx="52" cy="-50" r="21" fill="${p[2]}"/><circle cx="46" cy="-56" r="8" fill="#fff8"/><circle cx="-120" cy="0" r="0"/><path d="M-94-28l34 42M-60-52l34 50" stroke="${p[2]}" stroke-width="14" stroke-linecap="round"/></g>`;
@@ -131,7 +131,7 @@ const spar=(x,y,k)=>`<g transform="translate(${x} ${y}) scale(${k})"><path d="M-
 const hut=p=>berg(p)+spar(52,366,.9)+spar(356,374,1.1)+`<path d="M108 296h184v96H108z" fill="#8a4a1e"/><path d="M212 296h80v96h-80z" fill="#6a3613"/><path d="M108 318h184M108 342h184M108 366h184" stroke="#0002" stroke-width="3"/><path d="M80 304L200 218l120 86-14 14-106-74-106 74z" fill="#fff"/><path d="M106 296l94-66 94 66z" fill="#a55d29"/><rect x="180" y="334" width="40" height="58" fill="#3b1a08"/><rect x="126" y="326" width="36" height="30" fill="#ffd84a"/><rect x="238" y="326" width="36" height="30" fill="#ffd84a"/><circle cx="200" cy="272" r="13" fill="#ffd84a"/>${[0,1,2,3,4,5,6].map(i=>`<circle cx="${110+i*30}" cy="${308+(i%2)*7}" r="6" fill="${[p[2],'#ffd84a','#35b56c'][i%3]}"/>`).join('')}<path d="M-10 392q210-24 420 0v40H-10z" fill="#fff"/>`;
 const gond=p=>berg(p)+`<path d="M-10 168L410 236" stroke="#26130f" stroke-width="5"/><g transform="translate(196 202)"><path d="M0 0v40" stroke="#26130f" stroke-width="9"/><rect x="-22" y="-10" width="44" height="14" rx="7" fill="#26130f"/><rect x="-92" y="38" width="184" height="142" rx="26" fill="${p[2]}"/><path d="M40 38h26q26 0 26 26v90q0 26-26 26H40z" fill="#0002"/><path d="M-76 66q0-12 12-12h50v62h-62zM-4 54h68q12 0 12 12v50H-4z" fill="#dff3fb"/><path d="M-60 116v-22a15 15 0 0 1 30 0v22zM14 116V92a16 16 0 0 1 32 0v24z" fill="#33060f"/><circle cx="-45" cy="82" r="13" fill="#ffcfa8"/><circle cx="30" cy="80" r="13" fill="#ffcfa8"/><path d="M-59 80a14 14 0 0 1 28 0zM16 78a14 14 0 0 1 28 0z" fill="#ffc917"/><path d="M-92 134H92" stroke="#fff" stroke-width="7"/></g>`+spar(40,404,1)+spar(364,410,1.2);
 const bril=p=>`<path d="M-20 262Q200 196 420 262v76Q200 296-20 338z" fill="#26130f"/><g transform="translate(200 296)"><path d="M-150-62Q0-108 150-62q26 10 22 60-6 84-84 88-40 0-56-34Q16 34 0 34T-32 52q-16 34-56 34-78-4-84-88-4-50 22-60z" fill="#fff"/><path d="M-138-46Q0-88 138-46q18 8 15 44-6 66-66 70-28 0-42-30Q30 18 0 18t-45 20q-14 30-42 30-60-4-66-70-3-36 15-44z" fill="${p[1]}"/><clipPath id="CL"><path d="M-138-46Q0-88 138-46q18 8 15 44-6 66-66 70-28 0-42-30Q30 18 0 18t-45 20q-14 30-42 30-60-4-66-70-3-36 15-44z"/></clipPath><g clip-path="url(#CL)"><path d="M-160 80L-92-22l36 42 48-64 60 74 40-44 90 94z" fill="#fff"/><path d="M-8-44l60 74 40-44 90 94H20z" fill="#cfe0f2"/><circle cx="96" cy="-40" r="16" fill="${p[2]}"/><path d="M-120-60l-40 130h26l40-130z" fill="#fff5"/></g></g>`+`<path d="M-10 398q210-34 420 0v40H-10z" fill="#fff"/>`;
-const ART={carnaval:[p=>mug(44,.92)+mug(222,.92),steek,clown],limburg:[trom,accor,steek],'apres-ski':[hut,gond,bril]};let uid=0;
+const ART={carnaval:[p=>mug(44,.92)+mug(222,.92),steek,clown,trom,accor],'apres-ski':[hut,gond,bril]};let uid=0;
 const kunst=s=>{const n=h(s.id),P=PAL[s.genre]||PAL.carnaval,p=P[n%P.length],A=ART[s.genre]||ART.carnaval,id='c'+uid++;return`<svg viewBox="0 0 400 412" preserveAspectRatio="xMidYMax slice" aria-hidden="true"><rect width="400" height="420" fill="${p[0]}"/>${s.genre=='apres-ski'?'':conf(n,p)}${A[(n>>>5)%A.length](p).replaceAll('CL',id)}</svg>`};
 
 const keuze=()=>D.nummers.filter(s=>!ftr||s.genre==ftr).sort((a,b)=>sort=='kijk'?b.weergaven-a.weergaven:b.toegevoegd.localeCompare(a.toegevoegd)||(b.datum||'').localeCompare(a.datum||''));
@@ -170,7 +170,7 @@ function deck(){
  if(top1){$('deck').innerHTML=(r[2]?hoes(r[2],'h2'):'')+(r[1]?hoes(r[1],'h1'):'')+hoes(top1,'');$('ytl').href=yt(top1);volg();$('spot').href=sp(top1);
   $('info').textContent=ber||meta(top1)}
  else{sluit();const nee=keuze().filter(s=>st.nee[s.id]).length;$('deck').innerHTML=`<div class="leeg"><h2>Je bent bij</h2><p>Je hebt alles in deze keuze gehad. Nieuwe nummers komen hier vanzelf bij.</p>${nee?`<button class="k" id="weer">Overgeslagen nummers opnieuw (${nee})</button>`:''}</div>`;$('info').textContent=ber}
- ber='';const n=Object.keys(st.ja).length;$('tel').hidden=!n;$('tel').textContent=n}
+ ber='';const n=D.nummers.filter(s=>st.ja[s.id]).length;$('tel').hidden=!n;$('tel').textContent=n}
 function hits(){
  const L=mijn();
  if(!L.length){$('bewaard').innerHTML=`<div class="leeg" style="margin-top:16px"><p style="margin-top:0">${ftr?'Je hebt in dit genre nog niets bewaard.':'Je hebt nog niets bewaard. Swipe een hoes naar rechts en het nummer komt hier te staan.'}</p><a class="k" href="#swipen">Ga swipen</a></div>`;return}
@@ -221,7 +221,7 @@ fetch('hits.json',{cache:'no-cache'}).then(r=>{if(!r.ok)throw 0;return r.json()}
  D={nummers:j.nummers||[],nieuws:j.nieuws||[],agenda:j.agenda||[]};
  const nw=st.bezoek?D.nummers.filter(s=>s.toegevoegd>st.bezoek&&!st.ja[s.id]&&!st.nee[s.id]).length:0;if(nw)ber=nw==1?'1 nieuw nummer sinds je vorige bezoek':nw+' nieuwe nummers sinds je vorige bezoek';
  st.bezoek=j.bijgewerkt;save();nieuws();teken();
- $('voet').textContent=`Bijgewerkt op ${mooi(j.bijgewerkt)}. Gevonden via YouTube, Spotify-lijsten, Omroep Brabant, NOS en Snowplaza. Weergaven en leeftijd zijn van het moment van toevoegen en bij benadering. Wat je bewaart, blijft op dit apparaat.`;
+ $('voet').textContent=`Bijgewerkt op ${mooi(j.bijgewerkt)}. Gevonden via YouTube, Spotify-lijsten, Omroep Brabant, NOS en Snowplaza. Alleen nummers die sinds oktober 2026 zijn uitgebracht. Weergaven zijn van het moment van toevoegen. Wat je bewaart, blijft op dit apparaat.`;
 }).catch(()=>{$('info').textContent='De hits konden niet worden geladen. Ververs de pagina om het opnieuw te proberen.'});
 }
 </script></body></html>
