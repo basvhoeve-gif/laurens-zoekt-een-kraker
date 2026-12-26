@@ -1,5 +1,5 @@
 {
-"bijgewerkt":"2026-12-23",
+"bijgewerkt":"2026-12-26",
 "nummers":[
 {"id": "QUHCMMzHpLI", "titel": "Klap die munten op de bar", "artiest": "Lawineboys", "genre": "carnaval", "datum": "2026-11-05", "weergaven": 29305, "duur": "2:41", "spotify": true, "toegevoegd": "2026-12-23"},
 {"id": "QuBnyAwnOBk", "titel": "Bovenop de tafel", "artiest": "Stef Ekkel", "genre": "carnaval", "datum": "2026-10-30", "weergaven": 52150, "duur": "2:37", "spotify": true, "toegevoegd": "2026-12-23"},
@@ -39,11 +39,14 @@
 {"id": "hJpsx9UkF9E", "titel": "Eleonora", "artiest": "Frank van Weert & Danny Canters", "genre": "carnaval", "datum": "2026-12-03", "weergaven": 3993, "duur": "3:06", "spotify": true, "toegevoegd": "2026-12-23"},
 {"id": "skv2tcTGQIM", "titel": "Ik geloof nie, in monogamie!", "artiest": "Vino Martini", "genre": "carnaval", "datum": "2026-11-06", "weergaven": 5489, "duur": "3:58", "spotify": true, "toegevoegd": "2026-12-23"},
 {"id": "owffR8Yw9ZI", "titel": "Klusje voor een kusje", "artiest": "Thom Craane & CV de Gehaaide Gaoperkes", "genre": "carnaval", "datum": "2026-12-08", "weergaven": 1780, "duur": "3:09", "spotify": true, "toegevoegd": "2026-12-23"},
-{"id": "AJ0EiClCzRQ", "titel": "Shotjestijd", "artiest": "Rob Ronalds", "genre": "carnaval", "datum": "2026-12-03", "weergaven": 415, "duur": "2:15", "spotify": true, "toegevoegd": "2026-12-23"}
+{"id": "AJ0EiClCzRQ", "titel": "Shotjestijd", "artiest": "Rob Ronalds", "genre": "carnaval", "datum": "2026-12-03", "weergaven": 415, "duur": "2:15", "spotify": true, "toegevoegd": "2026-12-23"},
+{"id": "31bNuKJKz3Q", "titel": "Von Zeeland bis Tirol", "artiest": "Kaaskoppen", "genre": "apres-ski", "datum": "2026-12-25", "weergaven": 21, "duur": "3:01", "spotify": false, "toegevoegd": "2026-12-26"},
+{"id": "1tjYMJy6ilw", "titel": "Ik heb ons bed op Marktplaats gezet", "artiest": "Jessy Arjaans", "genre": "carnaval", "datum": "2026-11-05", "weergaven": 76758, "duur": "2:59", "spotify": true, "toegevoegd": "2026-12-26"}
 ],
 "nieuws":[
 {"datum": "2026-12-22", "kop": "Mosterd na de Maaltijd stopt na carnaval 2027", "tekst": "Het duo uit Hoeven, dat in 2018 Kies je Kraker won met Hé Jacqueline!, werkt nog aan een laatste nummer.", "bron": "Omroep Brabant", "url": "https://www.omroepbrabant.nl/nieuws/6040430/carnavalsduo-mosterd-na-de-maaltijd-stopt-het-is-mooi-geweest"},
 {"datum": "2026-12-18", "kop": "Rob van Daal overleden", "tekst": "De volkszanger, bekend van Ik wil een kus, is 64 jaar geworden.", "bron": "NOS", "url": "https://nos.nl/artikel/2644507-volkszanger-rob-van-daal-ik-wil-een-kus-overleden"},
+{"datum": "2026-12-14", "kop": "Zoon Vader Abraham stopt met inzet voor standbeeld", "tekst": "Walter Kartner blijft voorstander van een beeld van zijn vader in Breda, maar laat het initiatief aan anderen over.", "bron": "Omroep Brabant", "url": "https://www.omroepbrabant.nl/nieuws/6038671/zoon-vader-abraham-haakt-af-in-strijd-voor-standbeeld-trek-ik-niet-meer"},
 {"datum": "2026-12-07", "kop": "Café 't Karrewiel in Bavel is de 3 Uurkes Vurraf Kroeg", "tekst": "De dorpskroeg die door drie vrienden is gered, wint de verkiezing van Omroep Brabant.", "bron": "Omroep Brabant", "url": "https://www.omroepbrabant.nl/nieuws/6037330/drie-vrienden-redden-laatste-cafe-in-het-dorp-nu-3-uurkes-vurraf-kroeg"},
 {"datum": "2026-12-01", "kop": "Steeds meer carnavalsmuziek uit de computer", "tekst": "Kies je Kraker krijgt flink meer inzendingen die met AI zijn gemaakt. Die doen niet mee.", "bron": "Omroep Brabant", "url": "https://www.omroepbrabant.nl/nieuws/6036888/steeds-meer-kunstmatige-carnavalsmuziek-maar-ai-spreekt-geen-brabants"},
 {"datum": "2026-11-27", "kop": "Geen Karnaval Festival in 2027", "tekst": "Het hardstylefeest kreeg geen vergunning voor de nieuwe plek en wil in 2028 terugkomen.", "bron": "Omroep Brabant", "url": "https://www.omroepbrabant.nl/nieuws/6036498/karnaval-festival-slaat-dit-jaar-over-geen-vergunning-voor-nieuwe-plek"},
